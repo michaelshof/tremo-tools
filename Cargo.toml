@@ -1,0 +1,27 @@
+[package]
+name = "tremo-tools"
+version = "1.0.0"
+edition = "2021"
+description = "Cross-platform ASR6601/Tremo UART bootloader tools (CLI + GUI)"
+license = "MIT"
+default-run = "tremo-cli"
+
+[[bin]]
+name = "tremo-cli"
+path = "src/bin/tremo-cli.rs"
+
+[[bin]]
+name = "tremo-gui"
+path = "src/bin/tremo-gui.rs"
+
+[dependencies]
+anyhow = "1.0.105"
+byteorder = "1.5.1"
+clap = { version = "4.6.10", features = ["derive"] }
+crc32fast = "1.5.6"
+eframe = "0.31"
+egui = "0.31"
+hex = "0.4.3"
+rfd = "0.15"
+serialport = "4.10.1"
+thiserror = "2.0.21"
