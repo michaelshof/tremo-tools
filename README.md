@@ -14,6 +14,8 @@ cargo build --release
 
 Binaries land in `target/release/`.
 
+Tagged releases (`v*`) build natively on Linux x64, Windows x64, macOS arm64, and macOS x64 via GitHub Actions and attach archives to the GitHub Release.
+
 ## Flasher CLI (`tremo-cli`)
 
 Talks to the on-chip UART bootloader (921600 baud by default). Auto boot-entry needs DTR→GPIO2 and RTS→RESET.
