@@ -1,8 +1,8 @@
 [package]
 name = "tremo-tools"
-version = "1.0.0"
+version = "1.1.0"
 edition = "2021"
-description = "Cross-platform ASR6601/Tremo UART bootloader tools (CLI + GUI)"
+description = "Cross-platform Tremo/ASR6601 flasher and Dragino LHT65N AT config tools"
 license = "MIT"
 default-run = "tremo-cli"
 
@@ -13,6 +13,10 @@ path = "src/bin/tremo-cli.rs"
 [[bin]]
 name = "tremo-gui"
 path = "src/bin/tremo-gui.rs"
+
+[[bin]]
+name = "tremo-config-cli"
+path = "src/bin/tremo-config-cli.rs"
 
 [dependencies]
 anyhow = "1.0.105"

@@ -1,5 +1,6 @@
-//! Shared ASR6601 / Tremo bootloader library used by the `tremo-cli` and `tremo-gui` binaries.
+//! Shared library for Tremo / ASR6601 flashing and Dragino AT configuration tools.
 
+pub mod at;
 pub mod loader;
 
 pub use loader::{
